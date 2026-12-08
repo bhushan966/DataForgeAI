@@ -1,0 +1,41 @@
+# API
+fastapi
+uvicorn[standard]
+python-multipart
+
+# LangChain ecosystem
+langchain
+langchain-core
+langchain-groq
+langchain-google-genai
+langgraph
+langsmith
+
+# Data
+pandas
+numpy
+scipy
+scikit-learn
+statsmodels
+lightgbm
+imbalanced-learn
+pyarrow
+openpyxl
+xlrd
+chardet
+
+# File formats
+sqlparse
+
+# Output
+joblib
+jinja2
+
+# Config
+pydantic
+pydantic-settings
+python-dotenv
+
+# Utils
+aiofiles
+httpx
